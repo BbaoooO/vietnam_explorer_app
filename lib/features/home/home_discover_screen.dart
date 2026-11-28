@@ -689,13 +689,14 @@ class _HomeDiscoverScreenState extends State<HomeDiscoverScreen> //lớp này ch
                     Flexible(
                       child: Text(
                         _currentCity,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
+                        maxLines: 2,
+                        softWrap: true,
+                        overflow: TextOverflow.visible,
                         style: const TextStyle(
                           color: _text,
-                          fontSize: 17,
+                          fontSize: 13,
                           fontWeight: FontWeight.w800,
-                          letterSpacing: -0.2,
+                          height: 1.2,
                         ),
                       ),
                     ),
